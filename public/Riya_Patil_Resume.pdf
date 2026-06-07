@@ -1,0 +1,258 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 4 0 R /F2 6 0 R >> >> /MediaBox [0 0 595.275 841.889] /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3200 >>
+stream
+BT
+/F2 22 Tf
+50 800 Td
+(RIYA PATIL) Tj
+0 -25 Td
+/F2 11 Tf
+(Software Developer | IT Student | Aspiring Full Stack Developer) Tj
+0 -16 Td
+/F1 9.5 Tf
+(Email: riyadp602@gmail.com   |   Phone: +91 7720038779   |   Mumbai, Maharashtra, India) Tj
+ET
+
+0.5 w
+50 745 m
+545 745 l
+S
+
+BT
+/F2 12 Tf
+50 720 Td
+(PROFESSIONAL SUMMARY) Tj
+ET
+
+0.5 w
+50 710 m
+545 710 l
+S
+
+BT
+/F1 10 Tf
+50 692 Td
+(Enthusiastic and detail-oriented software developer with a strong foundation in Java, SQL, HTML, CSS, JavaScript, and) Tj
+0 -14 Td
+(web development technologies. Completed Diploma in Computer Technology with 88% and currently pursuing B.Tech) Tj
+0 -14 Td
+(in Information Technology. Passionate about developing innovative, user-friendly platforms while learning new tech.) Tj
+ET
+
+BT
+/F2 12 Tf
+50 645 Td
+(TECHNICAL SKILLS) Tj
+ET
+
+0.5 w
+50 635 m
+545 635 l
+S
+
+BT
+/F2 10 Tf
+50 615 Td
+(Programming Languages:) Tj
+/F1 10 Tf
+125 0 Td
+(Java, JavaScript, SQL) Tj
+-125 -15 Td
+/F2 10 Tf
+(Frontend Technologies:) Tj
+/F1 10 Tf
+125 0 Td
+(HTML5, CSS3, JavaScript, Bootstrap, jQuery) Tj
+-125 -15 Td
+/F2 10 Tf
+(Database & Tools:) Tj
+/F1 10 Tf
+125 0 Td
+(MySQL, Oracle SQL, VS Code, Eclipse, Git, GitHub) Tj
+ET
+
+BT
+/F2 12 Tf
+50 550 Td
+(WORK EXPERIENCE) Tj
+ET
+
+0.5 w
+50 540 m
+545 540 l
+S
+
+BT
+/F2 10.5 Tf
+50 520 Td
+(Web Development Intern) Tj
+/F1 10 Tf
+300 0 Td
+(Parigh Technology, Pen | Jun 2023 - Jul 2023) Tj
+ET
+
+BT
+/F1 10 Tf
+55 505 Td
+(- Worked on industrial frontend web development tasks, creating fully responsive browser experiences.) Tj
+0 -14 Td
+(- Developed web page drafts using semantic HTML5 structures and vanilla CSS3 layout configurations.) Tj
+0 -14 Td
+(- Created highly user-centric dashboard interfaces and static and dynamic mockup web applications.) Tj
+ET
+
+BT
+/F2 12 Tf
+50 455 Td
+(PRACTICAL PROJECTS) Tj
+ET
+
+0.5 w
+50 445 m
+545 445 l
+S
+
+BT
+/F2 11 Tf
+50 425 Td
+(Garbage Management System) Tj
+/F1 10 Tf
+300 0 Td
+(Jan 2024 - Apr 2024) Tj
+ET
+
+BT
+/F1 9 Tf
+50 412 Td
+(Technologies: PHP, MySQL, HTML, CSS, JavaScript) Tj
+ET
+
+BT
+/F1 9.5 Tf
+55 398 Td
+(- Created waste collection scheduling workflows for citizens and municipal drivers.) Tj
+0 -13 Td
+(- Integrated registration checks and session states with secure SQL parameters.) Tj
+ET
+
+BT
+/F2 11 Tf
+50 365 Td
+(Food Plazza Order Manager) Tj
+/F1 10 Tf
+300 0 Td
+(Mar 2025 - Apr 2025) Tj
+ET
+
+BT
+/F1 9 Tf
+50 352 Td
+(Technologies: Core Java, JDBC, Collections Framework, Advanced Java, MySQL) Tj
+ET
+
+BT
+/F1 9.5 Tf
+55 338 Td
+(- Designed command order pipelines executing transactional SQL queries via JDBC drivers.) Tj
+0 -13 Td
+(- Optimized menu indexing and session checks utilizing core Collections structures.) Tj
+ET
+
+BT
+/F2 12 Tf
+50 300 Td
+(EDUCATION) Tj
+ET
+
+0.5 w
+50 290 m
+545 290 l
+S
+
+BT
+/F2 10.5 Tf
+50 270 Td
+(B.Tech in Information Technology) Tj
+/F1 10 Tf
+300 0 Td
+(Pillai HOC College of Engineering | 2025 - 2028) Tj
+-300 -13 Td
+/F1 9.5 Tf
+(Current Status: Pursuing) Tj
+ET
+
+BT
+/F2 10.5 Tf
+50 235 Td
+(Diploma in Computer Technology) Tj
+/F1 10 Tf
+300 0 Td
+(Government Polytechnic Pen | 2021 - 2024) Tj
+-300 -13 Td
+/F1 9.5 Tf
+(Academic Score: Aggregate 88.00% (First Class with Distinction)) Tj
+ET
+
+BT
+/F2 10.5 Tf
+50 200 Td
+(Secondary School Certificate (SSC)) Tj
+/F1 10 Tf
+300 0 Td
+(A.T. Patil Vidyalaya Washi | 2020 - 2021) Tj
+-300 -13 Td
+/F1 9.5 Tf
+(Academic Score: Percentage 93.40% (Honors)) Tj
+ET
+
+BT
+/F2 12 Tf
+50 155 Td
+(ACCOMPLISHMENTS & MILESTONES) Tj
+ET
+
+0.5 w
+50 145 m
+545 145 l
+S
+
+BT
+/F1 10 Tf
+55 125 Td
+(- Completed high-scoring Diploma in Computer Technology (88.00%) and SSC (93.40%).) Tj
+0 -14 Td
+(- Successfully engineered database integrations for academic waste and restaurant applications.) Tj
+0 -14 Td
+(- Attained practical software design insights from web development internship training.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000244 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3480
+%%EOF
